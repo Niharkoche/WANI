@@ -1,0 +1,6 @@
+2026-11-28 14:13:35,788 - realtime - INFO - [realtime]📹 Available OpenCV camera indices: [0][/realtime]
+2026-11-28 14:13:35,793 - realtime - INFO - [realtime]📹 Available USB Serial COM ports: [][/realtime]
+2026-11-28 14:18:06,375 - realtime - INFO - [realtime]📹 Available OpenCV camera indices: [0][/realtime]
+2026-11-28 14:18:06,379 - realtime - INFO - [realtime]📹 Available USB Serial COM ports: [('COM9', 'USB-SERIAL CH340 (COM9)')][/realtime]
+2026-11-28 18:19:57,686 - realtime - INFO - [realtime]📹 Initializing real-time sign language detection...[/realtime]
+2026-11-28 18:21:51,465 - realtime - INFO - [realtime]📹 Initializing real-time sign language detection...[/realtime]

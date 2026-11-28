@@ -1,0 +1,7 @@
+2026-11-28 18:21:52,132 - model - ERROR - [error]Failed to load checkpoint: Error(s) in loading state_dict for DETR:
+	size mismatch for linear_class.weight: copying a param with shape torch.Size([4, 256]) from checkpoint, the shape in current model is torch.Size([8, 256]).
+	size mismatch for linear_class.bias: copying a param with shape torch.Size([4]) from checkpoint, the shape in current model is torch.Size([8]).[/error]
+2026-11-28 18:36:00,991 - model - WARNING - [warning]Class count changed (3 -> 7); loading backbone & transformer weights and reinitializing classification head.[/warning]
+2026-11-28 18:38:40,313 - model - WARNING - [warning]Class count changed (3 -> 7); loading backbone & transformer weights and reinitializing classification head.[/warning]
+2026-11-28 18:43:09,496 - model - WARNING - [warning]Class count changed (3 -> 7); loading backbone & transformer weights and reinitializing classification head.[/warning]
+2026-11-28 18:46:40,478 - model - WARNING - [warning]Class count changed (3 -> 7); loading backbone & transformer weights and reinitializing classification head.[/warning]
